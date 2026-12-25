@@ -96,6 +96,10 @@ height: auto;
 @media(max-width:780px){.shop-layout{display:block}.shop-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cart-preview{position:fixed;z-index:35;right:12px;bottom:12px;top:auto;width:min(330px,calc(100% - 24px));max-height:65dvh;padding:10px 13px;box-shadow:0 8px 30px #173e2b40}.cart-preview h2{display:none}.preview-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:transparent;color:var(--g);font-weight:800;padding:4px 0;cursor:pointer}.cart-preview:not(.expanded) .preview-body{display:none}.cart-preview .btn{min-height:40px}.floating{bottom:12px;left:12px;right:auto}.cart-page~.floating{display:none}.products{padding-bottom:100px}}
 @media(max-width:520px){.cart-layout{gap:10px}.cart-summary{padding:15px}.logo-mark{width:34px;height:34px}}
 
+/* Compact spacing between product descriptions and pack prices. */
+.shop-layout .card-body{height:auto;flex:1}
+.shop-layout .card .desc{min-height:0;margin:5px 0 4px}
+.shop-layout .card .price{min-height:0;margin:0}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"GroceryStore","name":"Ammu Organics","url":"https://ammuorganics.com/","description":"Wood-pressed oils, traditional foods, spices, flours, ghee and natural products from Nagercoil, Kanyakumari.","telephone":"+919629575552","email":"ammuorganicfood@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Nagercoil","addressRegion":"Tamil Nadu","addressCountry":"IN"},"sameAs":["https://www.instagram.com/ammuorganics8888/"],"identifier":{"@type":"PropertyValue","propertyID":"FSSAI License Number","value":"12422009000600"}}
